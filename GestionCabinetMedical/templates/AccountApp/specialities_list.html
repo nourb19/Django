@@ -1,0 +1,8 @@
+﻿<h1>Spécialités</h1>
+<ul>
+  {% for s in specialties %}
+    <li>{{ s.name }}</li>
+  {% empty %}
+    <li>Aucune spécialité.</li>
+  {% endfor %}
+</ul>
